@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scientific Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="main_conatiner">
+        <h2>Scientific Calculator</h2>
+        <input type="text" placeholder="0" id="input">
+        <div class="row1">
+            <button class="ac" onclick="clearAll()">AC</button>
+            <button class="del" onclick="clearOne()">DEL</button>
+            <button class="equal" onclick="equal(this)">=</button>
+        </div>
+        <div class="row1">
+            <button onclick="exponent(this)">exp</button>
+            <button onclick="getNumber(this)">7</button>
+            <button onclick="getNumber(this)">8</button>
+            <button onclick="getNumber(this)">9</button>
+            <button onclick="getOperator(this)">/</button>
+        </div>
+        <div class="row1">
+            <button onclick="naturalLog(this)">ln</button>
+            <button onclick="getNumber(this)">4</button>
+            <button onclick="getNumber(this)">5</button>
+            <button onclick="getNumber(this)">6</button>
+            <button onclick="getOperator(this)">*</button>
+        </div>
+        <div class="row1">
+            <button onclick="squareRoot(this)">sqrt</button>
+            <button onclick="getNumber(this)">1</button>
+            <button onclick="getNumber(this)">2</button>
+            <button onclick="getNumber(this)">3</button>
+            <button onclick="getOperator(this)">-</button>
+        </div>
+        <div class="row1">
+            <button onclick="square()">sq</button>
+            <button onclick="getNumber(this)">0</button>
+            <button onclick="getOperator(this)">.</button>
+            <button onclick="getOperator(this)">%</button>
+            <button onclick="getOperator(this)">+</button>
+        </div>
+        <div class="row1">
+            <button class="ac" onclick="cos(this)">cos</button>
+            <button class="del" onclick="sin(this)">sin</button>
+            <button class="equal" onclick="tan(this)">tan</button>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+
+</html>
